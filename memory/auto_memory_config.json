@@ -1,0 +1,42 @@
+{
+  "system": {
+    "enabled": true,
+    "version": "2.0",
+    "lastUpdated": "2026-03-03T13:22:30Z"
+  },
+  "rules": {
+    "autoCapture": {
+      "enabled": true,
+      "threshold": "important", // important, medium, all
+      "categories": [
+        {"name": "files", "keywords": ["文件", "文档", "图片", "发送", "传输"]},
+        {"name": "projects", "keywords": ["项目", "直播", "话术", "内容", "创作"]},
+        {"name": "decisions", "keywords": ["决定", "选择", "确认", "同意"]},
+        {"name": "requests", "keywords": ["需要", "希望", "想要", "请"]},
+        {"name": "instructions", "keywords": ["设置", "配置", "修改", "安装"]}
+      ]
+    },
+    "fileTracking": {
+      "enabled": true,
+      "trackAllFiles": true,
+      "metadataFields": ["filename", "size", "type", "date", "source", "purpose"]
+    },
+    "conversationArchiving": {
+      "enabled": true,
+      "archiveFrequency": "per_session",
+      "summaryEnabled": true
+    }
+  },
+  "storage": {
+    "daily": "memory/daily",
+    "projects": "memory/projects",
+    "topics": "memory/topics",
+    "index": "memory/index.json"
+  },
+  "retention": {
+    "daily": "30d",
+    "projects": "infinite",
+    "topics": "infinite",
+    "summaries": "90d"
+  }
+}

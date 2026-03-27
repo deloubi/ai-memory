@@ -1,0 +1,50 @@
+{
+  "lastUpdated": "2026-03-03T13:42:00Z",
+  "projects": [
+    {
+      "name": "直播话术",
+      "description": "三天直播话术 - 生命觉醒主题",
+      "files": [
+        "生命觉醒安身之术逐字稿（新）.docx",
+        "回家的路之安心之道逐字稿.docx",
+        "实修实证课程_整理版1.docx",
+        "直播全程文字.docx"
+      ],
+      "lastAccessed": "2026-03-03T13:42:00Z",
+      "location": "memory/projects/直播话术/"
+    }
+  ],
+  "topics": [
+    {
+      "name": "生命觉醒",
+      "relatedProjects": ["直播话术"],
+      "keywords": ["直播", "话术", "觉醒", "生命", "安身之术", "安心之道", "实修实证", "全程文字"]
+    }
+  ],
+  "recentFiles": [
+    {
+      "filename": "直播全程文字.docx",
+      "timestamp": "2026-03-03T13:42:00Z",
+      "type": "document",
+      "project": "直播话术"
+    },
+    {
+      "filename": "生命觉醒安身之术逐字稿（新）.docx",
+      "timestamp": "2026-03-03T13:28:29Z",
+      "type": "document",
+      "project": "直播话术"
+    },
+    {
+      "filename": "回家的路之安心之道逐字稿.docx",
+      "timestamp": "2026-03-03T13:28:29Z",
+      "type": "document",
+      "project": "直播话术"
+    },
+    {
+      "filename": "实修实证课程_整理版1.docx",
+      "timestamp": "2026-03-03T13:28:29Z",
+      "type": "document",
+      "project": "直播话术"
+    }
+  ]
+}
